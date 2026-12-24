@@ -1,0 +1,8 @@
+{
+  "description": "A production cake shop website for SK Home Baker in Malad East, Mumbai, with eggless custom cakes, WhatsApp ordering and an admin mode.",
+  "entry": "client/dist/index.html",
+  "name": "SK Home Baker Production Website",
+  "platformVersion": 33,
+  "runtime": "typescript",
+  "slug": "sk-home-baker-production-website"
+}
